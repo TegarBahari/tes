@@ -1,4 +1,4 @@
-
+Tugas
 TaduLapor adalah sebuah platform pelaporan mahasiswa Universitas Tadulako. Sistem ini memungkinkan mahasiswa menyampaikan laporan terkait akademik, fasilitas, dan administrasi kampus. Laporan yang dikirim akan dikelola melalui aplikasi oleh admin, yang bertugas sebagai pengelola sistem. Penanganan atau tindak lanjut terhadap laporan dilakukan oleh pihak birokrasi kampus atau unit yang memiliki kewenangan sesuai bidang laporan tersebut, seperti bagian akademik, kemahasiswaan, atau sarana dan prasarana.
 
 ## Lingkup Sistem
